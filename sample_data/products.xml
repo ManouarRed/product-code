@@ -1,0 +1,51 @@
+<catalog>
+  <category name="Footwear">
+    <product code="FW10001" name="Runner" />
+    <product code="FW10002" name="Trainer" />
+  </category>
+  <category name="Men">
+    <subcategory name="T-shirts">
+      <product code="DR20394" name="Graphic Tee" />
+      <product code="DR20395" name="Basic Tee" />
+    </subcategory>
+    <subcategory name="Sweatshirts">
+      <product code="SW30010" name="Pullover" />
+    </subcategory>
+    <subcategory name="Shorts,Trousers and Sweatpants">
+      <product code="ST40001" name="Sport Shorts" />
+    </subcategory>
+    <subcategory name="Jackets">
+      <product code="JK50099" name="Windbreaker" />
+    </subcategory>
+    <subcategory name="Tracksuits">
+      <product code="TS60005" name="Classic Tracksuit" />
+    </subcategory>
+  </category>
+  <category name="Women">
+    <subcategory name="T-shirts">
+      <product code="WD70003" name="Relaxed Tee" />
+    </subcategory>
+    <subcategory name="Sweatshirts">
+      <product code="WS80011" name="Cropped Hoodie" />
+    </subcategory>
+    <subcategory name="Shorts,Trousers, leggings and Sweatpants">
+      <product code="WL90021" name="Yoga Leggings" />
+    </subcategory>
+    <subcategory name="Skirts">
+      <product code="SK01005" name="Pleated Skirt" />
+    </subcategory>
+    <subcategory name="Jackets">
+      <product code="WJ02002" name="Denim Jacket" />
+    </subcategory>
+    <subcategory name="Tracksuits">
+      <product code="WT03007" name="Athleisure Set" />
+    </subcategory>
+  </category>
+  <category name="Socks">
+    <product code="SO04008" name="Crew Socks" />
+    <product code="SO04009" name="Ankle Socks" />
+  </category>
+  <category name="Caps">
+    <product code="CP05010" name="Baseball Cap" />
+  </category>
+</catalog>
